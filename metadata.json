@@ -1,0 +1,6 @@
+{
+  "name": "The Karighars - Luxury Interior Design",
+  "description": "Premium, high-end cinematic interior design studio based in Bangalore. Crafting Awwwards-level luxury homes with exquisite attention to detail.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
